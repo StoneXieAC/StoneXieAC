@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="32" viewBox="0 0 186 32" role="img" aria-label="Codeforces · StoneXie">
+  <rect width="186" height="32" rx="16" fill="#FFBF55"/>
+  <g fill="#4B2612">
+    <rect x="12" y="15" width="3" height="7" rx="1"/>
+    <rect x="17" y="10" width="3" height="12" rx="1"/>
+    <rect x="22" y="13" width="3" height="9" rx="1"/>
+    <text x="33" y="20" font-family="Verdana, Arial, sans-serif" font-size="11.5" font-weight="700">Codeforces · StoneXie</text>
+  </g>
+</svg>
