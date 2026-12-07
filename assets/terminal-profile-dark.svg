@@ -2,31 +2,30 @@
   <defs>
     <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#131922"/>
-      <stop offset="100%" stop-color="#161D28"/>
+      <stop offset="55%" stop-color="#131822"/>
+      <stop offset="100%" stop-color="#161C26"/>
     </linearGradient>
     <linearGradient id="accent-bar-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8AD8FF"/>
-      <stop offset="50%" stop-color="#FFACCE"/>
-      <stop offset="100%" stop-color="#FFBF55"/>
+      <stop offset="0%" stop-color="#79C0FF"/>
+      <stop offset="50%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
     </linearGradient>
     <linearGradient id="edu-line-dark" x1="0" y1="248" x2="0" y2="312" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8AD8FF"/>
-      <stop offset="100%" stop-color="#FFBF55"/>
+      <stop offset="0%" stop-color="#79C0FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#79C0FF" stop-opacity="0.35"/>
     </linearGradient>
     <linearGradient id="exp-line-dark" x1="0" y1="416" x2="0" y2="544" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8CE9D0"/>
-      <stop offset="50%" stop-color="#8AD8FF"/>
-      <stop offset="100%" stop-color="#FFACCE"/>
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
     </linearGradient>
     <linearGradient id="wave-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFBF55" stop-opacity="0.45"/>
-      <stop offset="35%" stop-color="#8AD8FF" stop-opacity="0.45"/>
-      <stop offset="70%" stop-color="#FFACCE" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#8CE9D0" stop-opacity="0.45"/>
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.45"/>
     </linearGradient>
     <pattern id="dot-grid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" opacity="0.6"/>
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" opacity="0.55"/>
     </pattern>
     <clipPath id="card-clip-dark">
       <rect x="1" y="1" width="838" height="900" rx="16"/>
@@ -43,28 +42,28 @@
     <rect x="1" y="1" width="838" height="900" rx="16" fill="url(#bg-dark)"/>
     <rect x="1" y="1" width="838" height="900" rx="16" fill="url(#dot-grid-dark)"/>
 
-    <!-- Subtle ambient glows -->
-    <ellipse cx="740" cy="120" rx="160" ry="80" fill="#8AD8FF" opacity="0.045">
-      <animate attributeName="opacity" values="0.03;0.07;0.03" dur="6s" repeatCount="indefinite"/>
+    <!-- Subtle tri-domain ambient glows aligned with section semantics -->
+    <ellipse cx="740" cy="140" rx="160" ry="80" fill="#79C0FF" opacity="0.045">
+      <animate attributeName="opacity" values="0.03;0.065;0.03" dur="6s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse cx="120" cy="460" rx="160" ry="90" fill="#FFACCE" opacity="0.04">
-      <animate attributeName="opacity" values="0.06;0.025;0.06" dur="7s" repeatCount="indefinite"/>
+    <ellipse cx="120" cy="460" rx="160" ry="90" fill="#6EE7B7" opacity="0.04">
+      <animate attributeName="opacity" values="0.055;0.025;0.055" dur="7s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse cx="700" cy="780" rx="170" ry="80" fill="#FFBF55" opacity="0.04">
-      <animate attributeName="opacity" values="0.03;0.065;0.03" dur="6.5s" repeatCount="indefinite"/>
+    <ellipse cx="700" cy="760" rx="170" ry="80" fill="#FBBF24" opacity="0.04">
+      <animate attributeName="opacity" values="0.03;0.06;0.03" dur="6.5s" repeatCount="indefinite"/>
     </ellipse>
 
     <!-- Terminal Title Bar -->
     <rect x="1" y="1" width="838" height="40" fill="#161B22" fill-opacity="0.92"/>
     <line x1="1" y1="41" x2="839" y2="41" stroke="#30363D" stroke-width="1"/>
-    <circle cx="24" cy="21" r="4.5" fill="#FFACCE"/>
-    <circle cx="39" cy="21" r="4.5" fill="#FFBF55"/>
-    <circle cx="54" cy="21" r="4.5" fill="#8AD8FF"/>
+    <circle cx="24" cy="21" r="4.5" fill="#FBBF24"/>
+    <circle cx="39" cy="21" r="4.5" fill="#6EE7B7"/>
+    <circle cx="54" cy="21" r="4.5" fill="#79C0FF"/>
     <text x="420" y="25" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">stonexie@neu: ~/profile — zsh</text>
 
     <!-- ==================== 1. whoami ==================== -->
     <text x="32" y="70" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#8CE9D0">stonexie@neu</tspan>:<tspan fill="#8AD8FF">~/profile</tspan>$ <tspan fill="#F0F6FC">whoami</tspan>
+      <tspan fill="#6EE7B7">stonexie@neu</tspan>:<tspan fill="#79C0FF">~/profile</tspan>$ <tspan fill="#F0F6FC">whoami</tspan>
     </text>
 
     <rect x="32" y="86" width="3" height="86" rx="1.5" fill="url(#accent-bar-dark)">
@@ -72,150 +71,148 @@
     </rect>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#C9D1D9">
-      <text x="48" y="100">I'm a Software Engineering undergraduate in the FinTech track at <tspan fill="#FFACCE" font-weight="600">Northeastern University, China</tspan>,</text>
-      <text x="48" y="122">and an incoming M.Sc. student in Computer Science at Nanjing University (<tspan fill="#8AD8FF" font-weight="600">LAMDA Group</tspan>).</text>
-      <text x="48" y="144">I served as captain of the university's ACM team and qualified for the <tspan fill="#FFBF55" font-weight="600">50th ICPC World Finals</tspan>.</text>
-      <text x="48" y="166">Previously interned at Nonconvex Intelligent Technology; currently at <tspan fill="#8CE9D0" font-weight="600">Mengxi Investment</tspan> (Quant Research).</text>
+      <text x="48" y="100">I'm a Software Engineering undergraduate in the FinTech track at <tspan font-weight="600">Northeastern University, China</tspan>,</text>
+      <text x="48" y="122">and an incoming M.Sc. student in Computer Science at <tspan font-weight="600">Nanjing University (LAMDA Group)</tspan>.</text>
+      <text x="48" y="144">I served as captain of the university's ACM team and qualified for the <tspan font-weight="600">50th ICPC World Finals</tspan>.</text>
+      <text x="48" y="166">Previously interned at Nonconvex Intelligent Technology; currently at <tspan font-weight="600">Mengxi Investment (Quant Research)</tspan>.</text>
     </g>
 
-    <!-- ==================== 2. cat education.log ==================== -->
+    <!-- ==================== 2. cat education.log (Academic: Sky) ==================== -->
     <text x="32" y="206" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#8CE9D0">stonexie@neu</tspan>:<tspan fill="#8AD8FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat education.log</tspan>
+      <tspan fill="#6EE7B7">stonexie@neu</tspan>:<tspan fill="#79C0FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat education.log</tspan>
     </text>
 
     <line x1="46" y1="248" x2="46" y2="312" stroke="url(#edu-line-dark)" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round">
       <animate attributeName="stroke-dashoffset" from="20" to="0" dur="2.2s" repeatCount="indefinite"/>
     </line>
 
-    <!-- Edu 1 (Diamond marker) -->
+    <!-- Edu 1 (Primary Academic Focus) -->
     <g transform="translate(46, 248) rotate(45)">
-      <rect x="-7" y="-7" width="14" height="14" rx="2.5" fill="#8AD8FF" opacity="0.20">
-        <animate attributeName="opacity" values="0.32;0.08;0.32" dur="2.8s" repeatCount="indefinite"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="2.5" fill="#79C0FF" opacity="0.22">
+        <animate attributeName="opacity" values="0.34;0.08;0.34" dur="2.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#8AD8FF"/>
+      <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#79C0FF"/>
     </g>
-    <rect x="68" y="221" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <rect x="68" y="221" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#3B4656" stroke-width="1"/>
     <text x="86" y="244" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
-      Nanjing University <tspan fill="#8B949E" font-weight="500" font-size="12.5">· School of Artificial Intelligence, </tspan><tspan fill="#8AD8FF" font-weight="600" font-size="12.5">LAMDA Group</tspan>
+      Nanjing University <tspan fill="#8B949E" font-weight="500" font-size="12.5">· School of Artificial Intelligence, LAMDA Group</tspan>
     </text>
-    <text x="790" y="243" text-anchor="end" fill="#8AD8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2027.09 (Expected)</text>
+    <text x="790" y="243" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2027.09 (Expected)</text>
     <text x="86" y="264" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">M.Sc. in Computer Science and Technology <tspan fill="#8B949E">(Admitted)</tspan></text>
 
-    <!-- Edu 2 (Diamond marker) -->
+    <!-- Edu 2 (Undergraduate Foundation) -->
     <g transform="translate(46, 312) rotate(45)">
-      <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#FFBF55">
-        <animate attributeName="opacity" values="1;0.5;1" dur="3.2s" repeatCount="indefinite"/>
-      </rect>
+      <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#79C0FF" fill-opacity="0.35" stroke="#79C0FF" stroke-width="1.5" stroke-opacity="0.85"/>
     </g>
-    <rect x="68" y="285" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <rect x="68" y="285" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
     <text x="86" y="308" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
       Northeastern University, China <tspan fill="#8B949E" font-weight="500" font-size="12.5">· School of Software</tspan>
     </text>
-    <text x="790" y="307" text-anchor="end" fill="#FFBF55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2023.09 – 2027.06</text>
+    <text x="790" y="307" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2023.09 – 2027.06 (Expected)</text>
     <text x="86" y="328" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">B.Eng. in Software Engineering <tspan fill="#8B949E">(FinTech Track)</tspan></text>
 
-    <!-- ==================== 3. cat experience.log ==================== -->
+    <!-- ==================== 3. cat experience.log (Quant: Emerald, ACM: Amber) ==================== -->
     <text x="32" y="374" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#8CE9D0">stonexie@neu</tspan>:<tspan fill="#8AD8FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat experience.log</tspan>
+      <tspan fill="#6EE7B7">stonexie@neu</tspan>:<tspan fill="#79C0FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat experience.log</tspan>
     </text>
 
     <line x1="46" y1="416" x2="46" y2="544" stroke="url(#exp-line-dark)" stroke-width="2" stroke-linecap="round">
-      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.45;0.9;0.45" dur="3.2s" repeatCount="indefinite"/>
     </line>
 
-    <!-- Exp 1 -->
-    <circle cx="46" cy="416" r="8" fill="#8CE9D0" opacity="0.20">
+    <!-- Exp 1 (Current Quant) -->
+    <circle cx="46" cy="416" r="8" fill="#6EE7B7" opacity="0.22">
       <animate attributeName="r" values="6;11;6" dur="2.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.32;0.06;0.32" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.34;0.06;0.34" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="46" cy="416" r="4.5" fill="#8CE9D0"/>
-    <rect x="68" y="389" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="46" cy="416" r="4.5" fill="#6EE7B7"/>
+    <rect x="68" y="389" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#3B4656" stroke-width="1"/>
     <text x="86" y="412" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Mengxi Investment</text>
-    <text x="790" y="411" text-anchor="end" fill="#8CE9D0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2026.11 – Present</text>
+    <text x="790" y="411" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2026.11 – Present</text>
     <text x="86" y="432" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Quantitative Research Intern</text>
 
-    <!-- Exp 2 -->
-    <circle cx="46" cy="480" r="4.5" fill="#8AD8FF">
-      <animate attributeName="opacity" values="1;0.45;1" dur="3.0s" begin="0.4s" repeatCount="indefinite"/>
-    </circle>
-    <rect x="68" y="453" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <!-- Exp 2 (Past Quant) -->
+    <circle cx="46" cy="480" r="4.5" fill="#161B22" stroke="#6EE7B7" stroke-width="2" stroke-opacity="0.85"/>
+    <rect x="68" y="453" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
     <text x="86" y="476" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Nonconvex Intelligent Technology</text>
-    <text x="790" y="475" text-anchor="end" fill="#8AD8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2026.01 – 2026.04</text>
+    <text x="790" y="475" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2026.01 – 2026.04</text>
     <text x="86" y="496" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Quantitative Research Intern</text>
 
-    <!-- Exp 3 -->
-    <circle cx="46" cy="544" r="4.5" fill="#FFACCE">
-      <animate attributeName="opacity" values="1;0.45;1" dur="3.0s" begin="0.8s" repeatCount="indefinite"/>
+    <!-- Exp 3 (Competitive Programming Leadership) -->
+    <circle cx="46" cy="544" r="4.5" fill="#FBBF24">
+      <animate attributeName="opacity" values="1;0.5;1" dur="3.0s" begin="0.8s" repeatCount="indefinite"/>
     </circle>
-    <rect x="68" y="517" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <rect x="68" y="517" width="740" height="54" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
     <text x="86" y="540" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Northeastern University ACM Team</text>
-    <text x="790" y="539" text-anchor="end" fill="#FFACCE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2024.09 – 2026.09</text>
+    <text x="790" y="539" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2024.09 – 2026.09</text>
     <text x="86" y="560" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Captain <tspan fill="#8B949E">· Team selection, training &amp; on-campus contests</tspan></text>
 
-    <!-- ==================== 4. cat achievements.log ==================== -->
+    <!-- ==================== 4. cat achievements.log (Honors: Unified Amber) ==================== -->
     <text x="32" y="606" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#8CE9D0">stonexie@neu</tspan>:<tspan fill="#8AD8FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat achievements.log</tspan>
+      <tspan fill="#6EE7B7">stonexie@neu</tspan>:<tspan fill="#79C0FF">~/profile</tspan>$ <tspan fill="#F0F6FC">cat achievements.log</tspan>
     </text>
 
-    <!-- Ach 1 -->
-    <rect x="32" y="622" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <g transform="translate(48, 636)" fill="none" stroke="#FFBF55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="10" cy="12" r="6">
-        <animate attributeName="stroke-opacity" values="1;0.5;1" dur="2.6s" repeatCount="indefinite"/>
+    <!-- Ach 1 (Flagship Gold Medal) -->
+    <rect x="32" y="622" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.90" stroke="#524322" stroke-width="1.2"/>
+    <rect x="44" y="632" width="28" height="28" rx="7" fill="#FBBF24" fill-opacity="0.14"/>
+    <g transform="translate(48, 636)" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10" cy="12" r="5.5">
+        <animate attributeName="stroke-opacity" values="1;0.55;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <path d="M7.5 6.5 6 2h8l-1.5 4.5"/>
-      <circle cx="10" cy="12" r="2.2" fill="#FFBF55" stroke="none">
+      <path d="M7.5 6.8 6 2.5h8l-1.5 4.3"/>
+      <circle cx="10" cy="12" r="2" fill="#FBBF24" stroke="none">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <text x="80" y="643" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 50th ICPC Asia East Continent Final Contest</text>
-    <text x="80" y="661" fill="#FFBF55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Gold Medal <tspan fill="#8B949E" font-weight="500">· Qualified for the ICPC World Finals</tspan></text>
-    <text x="790" y="650" text-anchor="end" fill="#FFBF55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2026.02</text>
+    <text x="84" y="643" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 50th ICPC Asia East Continent Final Contest</text>
+    <text x="84" y="661" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Gold Medal <tspan fill="#8B949E" font-weight="500">· Qualified for the ICPC World Finals</tspan></text>
+    <text x="790" y="650" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2026.02</text>
 
     <!-- Ach 2 -->
-    <rect x="32" y="678" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <g transform="translate(48, 692)" fill="none" stroke="#8AD8FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M5 3h10v4a5 5 0 0 1-10 0z"/>
-      <path d="M5 4.5H3a1.5 1.5 0 0 0 0 3h2M15 4.5h2a1.5 1.5 0 0 1 0 3h-2M10 12v4M6.5 16h7"/>
-      <circle cx="10" cy="6.5" r="1.2" fill="#8AD8FF" stroke="none">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
-      </circle>
+    <rect x="32" y="678" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
+    <rect x="44" y="688" width="28" height="28" rx="7" fill="#FBBF24" fill-opacity="0.08"/>
+    <g transform="translate(48, 692)" fill="none" stroke="#D4A359" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 3.5h10v3.8a5 5 0 0 1-10 0z"/>
+      <path d="M5 5H3.2a1.4 1.4 0 0 0 0 2.8H5M15 5h1.8a1.4 1.4 0 0 1 0 2.8H15M10 12.2v3.5M6.8 15.7h6.4"/>
+      <circle cx="10" cy="6.8" r="1.1" fill="#D4A359" stroke="none"/>
     </g>
-    <text x="80" y="699" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 11th CCPC Zhengzhou Site</text>
-    <text x="80" y="717" fill="#8AD8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">3rd Place</text>
-    <text x="790" y="706" text-anchor="end" fill="#8AD8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2025.11</text>
+    <text x="84" y="699" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 11th CCPC Zhengzhou Site</text>
+    <text x="84" y="717" fill="#D4A359" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">3rd Place</text>
+    <text x="790" y="706" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2025.11</text>
 
     <!-- Ach 3 -->
-    <rect x="32" y="734" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <g transform="translate(48, 748)" fill="none" stroke="#FFACCE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M5 3h10v4a5 5 0 0 1-10 0z"/>
-      <path d="M5 4.5H3a1.5 1.5 0 0 0 0 3h2M15 4.5h2a1.5 1.5 0 0 1 0 3h-2M10 12v4M6.5 16h7"/>
-      <circle cx="10" cy="6.5" r="1.2" fill="#FFACCE" stroke="none">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+    <rect x="32" y="734" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
+    <rect x="44" y="744" width="28" height="28" rx="7" fill="#FBBF24" fill-opacity="0.10"/>
+    <g transform="translate(48, 748)" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 3.5h10v3.8a5 5 0 0 1-10 0z"/>
+      <path d="M5 5H3.2a1.4 1.4 0 0 0 0 2.8H5M15 5h1.8a1.4 1.4 0 0 1 0 2.8H15M10 12.2v3.5M6.8 15.7h6.4"/>
+      <circle cx="10" cy="6.8" r="1.1" fill="#FBBF24" stroke="none">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <text x="80" y="755" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 50th ICPC Xi'an National Invitational Contest</text>
-    <text x="80" y="773" fill="#FFACCE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Champion</text>
-    <text x="790" y="762" text-anchor="end" fill="#FFACCE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2025.05</text>
+    <text x="84" y="755" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 50th ICPC Xi'an National Invitational Contest</text>
+    <text x="84" y="773" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Champion</text>
+    <text x="790" y="762" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2025.05</text>
 
     <!-- Ach 4 -->
-    <rect x="32" y="790" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <g transform="translate(48, 804)" fill="none" stroke="#8CE9D0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M5 3h10v4a5 5 0 0 1-10 0z"/>
-      <path d="M5 4.5H3a1.5 1.5 0 0 0 0 3h2M15 4.5h2a1.5 1.5 0 0 1 0 3h-2M10 12v4M6.5 16h7"/>
-      <circle cx="10" cy="6.5" r="1.2" fill="#8CE9D0" stroke="none">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+    <rect x="32" y="790" width="776" height="48" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1"/>
+    <rect x="44" y="800" width="28" height="28" rx="7" fill="#FBBF24" fill-opacity="0.10"/>
+    <g transform="translate(48, 804)" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 3.5h10v3.8a5 5 0 0 1-10 0z"/>
+      <path d="M5 5H3.2a1.4 1.4 0 0 0 0 2.8H5M15 5h1.8a1.4 1.4 0 0 1 0 2.8H15M10 12.2v3.5M6.8 15.7h6.4"/>
+      <circle cx="10" cy="6.8" r="1.1" fill="#FBBF24" stroke="none">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <text x="80" y="811" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 20th Northeast Collegiate Programming Contest</text>
-    <text x="80" y="829" fill="#8CE9D0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Champion</text>
-    <text x="790" y="818" text-anchor="end" fill="#8CE9D0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">2026.05</text>
+    <text x="84" y="811" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">The 20th Northeast Collegiate Programming Contest</text>
+    <text x="84" y="829" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Champion</text>
+    <text x="790" y="818" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">2026.05</text>
 
     <!-- ==================== Final idle prompt ==================== -->
     <text x="32" y="872" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#8CE9D0">stonexie@neu</tspan>:<tspan fill="#8AD8FF">~/profile</tspan>$
+      <tspan fill="#6EE7B7">stonexie@neu</tspan>:<tspan fill="#79C0FF">~/profile</tspan>$
     </text>
-    <rect class="cursor" x="216" y="861" width="7.5" height="13.5" rx="1.5" fill="#8AD8FF"/>
+    <rect class="cursor" x="216" y="861" width="7.5" height="13.5" rx="1.5" fill="#79C0FF"/>
 
     <!-- Flowing bottom accent line -->
     <line x1="0" y1="900" x2="840" y2="900" stroke="url(#wave-dark)" stroke-width="2" stroke-dasharray="24 14">

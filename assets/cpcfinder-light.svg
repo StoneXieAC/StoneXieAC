@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="34" viewBox="0 0 178 34" role="img" aria-label="CPC Finder · Profile">
+  <rect x="0.75" y="0.75" width="176.5" height="32.5" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="7" y="6" width="22" height="22" rx="6" fill="#FEF3C7"/>
+  <g fill="none" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 12h8v3a4 4 0 0 1-8 0z"/>
+    <path d="M14 13h-1.8a1.3 1.3 0 0 0 0 2.6H14M22 13h1.8a1.3 1.3 0 0 1 0 2.6H22M18 19v2.8M15.2 21.8h5.6"/>
+    <circle cx="18" cy="14.8" r="0.9" fill="#D97706" stroke="none">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="37" y="21" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.01em">CPC Finder <tspan fill="#94A3B8" font-weight="400">·</tspan> <tspan fill="#D97706">Profile</tspan></text>
+</svg>
