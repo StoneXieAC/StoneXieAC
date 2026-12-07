@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="201" height="32" viewBox="0 0 201 32" role="img" aria-label="Homepage · StoneXieAC">
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="34" viewBox="0 0 202 34" role="img" aria-label="Homepage · StoneXieAC">
   <defs>
     <linearGradient id="hp-grad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#9BE0FF"/>
       <stop offset="100%" stop-color="#78CEFA"/>
     </linearGradient>
   </defs>
-  <rect width="201" height="32" rx="16" fill="url(#hp-grad)"/>
-  <rect x="0.75" y="0.75" width="199.5" height="30.5" rx="15.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1"/>
-  <g fill="#163659">
+  <rect width="202" height="34" rx="17" fill="url(#hp-grad)"/>
+  <rect x="0.75" y="0.75" width="200.5" height="32.5" rx="16.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1"/>
+  <g transform="translate(3, 1)" fill="#163659">
     <path d="M12.5 15.5 19 10l6.5 5.5h-1.8V22h-3.1v-4h-3.2v4h-3.1v-6.5z">
       <animate attributeName="opacity" values="1;0.78;1" dur="3.4s" repeatCount="indefinite"/>
     </path>
