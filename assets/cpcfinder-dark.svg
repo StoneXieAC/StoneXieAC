@@ -1,12 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="178" height="34" viewBox="0 0 178 34" role="img" aria-label="CPC Finder · Profile">
-  <rect x="0.75" y="0.75" width="176.5" height="32.5" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
-  <rect x="7" y="6" width="22" height="22" rx="6" fill="#FBBF24" fill-opacity="0.14"/>
-  <g fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M14 12h8v3a4 4 0 0 1-8 0z"/>
-    <path d="M14 13h-1.8a1.3 1.3 0 0 0 0 2.6H14M22 13h1.8a1.3 1.3 0 0 1 0 2.6H22M18 19v2.8M15.2 21.8h5.6"/>
-    <circle cx="18" cy="14.8" r="0.9" fill="#FBBF24" stroke="none">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="44" viewBox="0 0 185 44" role="img" aria-label="CPC Finder · Profile">
+  <defs>
+    <clipPath id="cpc-clip-dark">
+      <rect x="1" y="1" width="183" height="42" rx="5"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#cpc-clip-dark)">
+    <rect x="1" y="1" width="183" height="42" fill="#0F1623"/>
+    <rect x="1" y="1" width="42" height="42" fill="#141E2F"/>
+    <rect x="1" y="1" width="3.5" height="42" fill="#FBBF24"/>
+    <line x1="43" y1="1" x2="43" y2="43" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Precision 1.5px Chamfered Geometric Chalice Icon -->
+    <g fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M 17 13.5 H 29 V 20 L 25.5 23.5 H 20.5 L 17 20 Z" fill="#FBBF24" fill-opacity="0.15"/>
+      <path d="M 17 15.5 H 14 V 18.5 L 17 20 M 29 15.5 H 32 V 18.5 L 29 20" stroke-width="1.35"/>
+      <path d="M 23 23.5 V 29 M 18.5 29 H 27.5"/>
+      <rect x="21.8" y="16.6" width="2.4" height="2.4" fill="#FBBF24" stroke="none">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- TUI Module Metadata & Command Target -->
+    <text x="53" y="17" class="mono" font-size="9" font-weight="700" fill="#64748B" letter-spacing="0.05em">02 // CPC_FINDER</text>
+    <text x="53" y="33" class="mono" font-size="11.5" font-weight="700" fill="#F1F5F9"><tspan fill="#FBBF24">&gt;</tspan> Profile</text>
+
+    <!-- Top-Right Launch Arrow & Bottom-Right Calibration Reticle -->
+    <path d="M 168 15 L 174 9 M 169.5 9 H 174 V 13.5" fill="none" stroke="#475569" stroke-width="1.25" stroke-linecap="square"/>
+    <path d="M 174 38 H 178 V 34" fill="none" stroke="#334155" stroke-width="1.15" stroke-linecap="square"/>
   </g>
-  <text x="37" y="21" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.01em">CPC Finder <tspan fill="#8B949E" font-weight="400">·</tspan> <tspan fill="#FBBF24">Profile</tspan></text>
+  <rect x="1" y="1" width="183" height="42" rx="5" fill="none" stroke="#293548" stroke-width="1.2"/>
 </svg>
